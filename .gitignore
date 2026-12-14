@@ -1,0 +1,13 @@
+# data (see README.md) and outputs of the notebooks
+data/*
+!data/.gitkeep
+results/figures/
+results/tables/
+
+# private files
+.env
+
+# system and Python files
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
